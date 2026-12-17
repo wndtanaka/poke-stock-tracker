@@ -2,15 +2,15 @@
  "meta": {
   "amazon_au": {
    "consecutive_failures": 0,
-   "last_success": "2026-12-17T19:18:01Z"
+   "last_success": "2026-12-17T19:27:36Z"
   },
   "jbhifi": {
    "consecutive_failures": 0,
-   "last_success": "2026-12-17T19:18:01Z"
+   "last_success": "2026-12-17T19:27:36Z"
   },
   "toymate": {
    "consecutive_failures": 0,
-   "last_success": "2026-12-17T19:18:01Z"
+   "last_success": "2026-12-17T19:27:36Z"
   }
  },
  "stores": {
