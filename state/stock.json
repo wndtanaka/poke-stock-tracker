@@ -2,15 +2,15 @@
  "meta": {
   "amazon_au": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-01T08:01:28Z"
+   "last_success": "2027-01-01T16:31:54Z"
   },
   "jbhifi": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-01T08:01:28Z"
+   "last_success": "2027-01-01T16:31:54Z"
   },
   "toymate": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-01T08:01:28Z"
+   "last_success": "2027-01-01T16:31:54Z"
   }
  },
  "stores": {
@@ -20,7 +20,7 @@
     "first_seen": "2026-07-06T13:21:48Z",
     "image": null,
     "last_alert": 1787666645.184664,
-    "price": 8318.0,
+    "price": 6999.0,
     "status": "Out of stock",
     "title": "Pokemon TCG Mega Evolutions 4 Three Packs",
     "url": "https://www.amazon.com.au/dp/B0GR6M4JV3"
@@ -40,7 +40,7 @@
     "first_seen": "2026-07-06T13:21:48Z",
     "image": null,
     "last_alert": 1798765358.9652498,
-    "price": 16500.0,
+    "price": 15098.0,
     "status": "Out of stock",
     "title": "Pokemon TCG Mega Evolutions 5 Pitch Black Elite Trainer Box",
     "url": "https://www.amazon.com.au/dp/B0GYVHLP4L"
