@@ -2,15 +2,15 @@
  "meta": {
   "amazon_au": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-02T07:37:34Z"
+   "last_success": "2027-01-02T14:47:27Z"
   },
   "jbhifi": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-02T07:37:34Z"
+   "last_success": "2027-01-02T14:47:27Z"
   },
   "toymate": {
    "consecutive_failures": 0,
-   "last_success": "2027-01-02T07:37:34Z"
+   "last_success": "2027-01-02T14:47:27Z"
   }
  },
  "stores": {
@@ -22,7 +22,7 @@
     "last_alert": 1787666645.184664,
     "price": null,
     "status": "Out of stock",
-    "title": "Pokemon TCG Mega Evolutions 4 Chaos Rising Three Packs",
+    "title": "Pokemon TCG Mega Evolutions 4 Three Packs",
     "url": "https://www.amazon.com.au/dp/B0GR6M4JV3"
    },
    "B0GR6N18F6": {
@@ -32,7 +32,7 @@
     "last_alert": 1798111232.5629327,
     "price": null,
     "status": "Out of stock",
-    "title": "Pokemon TCG Mega Evolutions 4 Chaos Rising Elite Trainer Box",
+    "title": "Pokemon TCG Mega Evolutions 4 Elite Trainer Box",
     "url": "https://www.amazon.com.au/dp/B0GR6N18F6"
    },
    "B0GYVHLP4L": {
